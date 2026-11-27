@@ -14,15 +14,19 @@ The developer website for all Coder111 Apps games, hosted on GitHub Pages. It's 
 |---|---|---|
 | Developer website | https://coder111-apps.github.io | Play Console → Store settings → Website |
 | Jar Pour privacy policy | https://coder111-apps.github.io/jar-pour/privacy-policy.html | Play Console → App content → Privacy policy |
+| Ludo Likers privacy policy | https://coder111-apps.github.io/ludo-likers/privacy-policy.html | Play Console (Ludo Likers) → App content → Privacy policy |
 | app-ads.txt | https://coder111-apps.github.io/app-ads.txt | Read by AdMob automatically |
 
-**Don't rename the org, the repo or `jar-pour/privacy-policy.html`.** Play Console points to these URLs; if one breaks, Play can flag the app.
+**Don't rename the org, the repo, `jar-pour/privacy-policy.html` or `ludo-likers/privacy-policy.html`.** Play Console points to these URLs; if one breaks, Play can flag the app.
 
 ## Files
 ```
 index.html                     Home page: intro, apps list, contact
 jar-pour/index.html            Jar Pour app page
 jar-pour/privacy-policy.html   Jar Pour privacy policy
+ludo-likers/index.html        Ludo Likers app page
+ludo-likers/privacy-policy.html  Ludo Likers privacy policy
+ludo-likers/icon.png          Ludo Likers icon
 app-ads.txt                    AdMob authorised sellers (must stay at the root)
 privacy-policy.html            Old address, redirects to jar-pour/privacy-policy.html
 404.html                       Not-found page
